@@ -5,6 +5,7 @@ Usage:
     python deploy.py --preview  same, but publish a draft preview URL instead
     python deploy.py --no-deploy  build, test and copy only
 """
+
 from pathlib import Path
 import shutil
 import subprocess
@@ -44,7 +45,9 @@ def main():
         return
     npx = shutil.which("npx")
     if not npx:
-        sys.exit("npx not found. Install Node.js, or drag the site folder onto https://app.netlify.com/drop")
+        sys.exit(
+            "npx not found. Install Node.js, or drag the site folder onto https://app.netlify.com/drop"
+        )
     cmd = [npx, "--yes", "netlify-cli", "deploy", "--dir", "site"]
     if "--preview" not in args:
         cmd.append("--prod")
