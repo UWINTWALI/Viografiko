@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';connect-src 'self';style-src 'unsafe-inline';script-src 'unsafe-inline';font-src data:; img-src data:;object-src 'none';base-uri 'none';form-action 'none'">
+<title>Folio · Résumé &amp; CV builder</title>
+<style>/*STYLES*/</style>
+</head>
+<body>
+<header class="bar">
+  <button id="brand" data-act="home" aria-label="Folio home"><svg width="33" height="37" viewBox="0 0 34 38" fill="none" aria-hidden="true"><path d="M3 7 24 1v26L3 36Z" fill="#a9c3ad"/><path d="M9 5h22v28H9z" fill="#164e41"/><path stroke="#f5f5eb" stroke-width="2" d="M14 12h12m-12 5h12m-12 5h7"/></svg>Folio</button>
+  <div id="docTitle"></div>
+  <div class="spacer"></div>
+  <small id="local"></small>
+  <button class="btn plain" data-act="drafts" id="drafts"></button>
+  <button class="btn solid" data-act="export" id="export" hidden></button>
+</header>
+<main>
+ <section id="editor" aria-label="Editor">
+  <div id="progress"></div>
+  <div id="formScroll"><div id="form"></div></div>
+  <footer id="foot"></footer>
+ </section>
+ <section id="preview" aria-label="Live preview">
+   <div id="toolbar"></div>
+   <div id="paperScroll"><div id="papers"></div></div>
+   <div id="warning" role="status"></div>
+ </section>
+</main>
+<div id="toast" role="status"></div>
+<dialog id="dialog"><div id="dialogInside"></div></dialog>
+<input id="import" type="file" accept=".json,application/json" hidden>
+<div id="printout"></div>
+<script>
+'use strict';
+const fonts=/*FONTS*/;
+/*BUNDLE*/
+</script>
+<!--NOTICES-->
+</body></html>
